@@ -107,3 +107,4 @@ curl -X GET "localhost:9200/_cat/nodes?v=true"
 
 проверяем
 ![alt text](image-4.png)
+![alt text](image-5.png)
